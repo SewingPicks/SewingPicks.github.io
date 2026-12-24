@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sewingpicks.github.io/sitemap.xml
